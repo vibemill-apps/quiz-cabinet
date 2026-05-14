@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Reality Quiz</title>
+    <link rel="stylesheet" href="/static/game.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1 id="title">📺 Cabinet Reality Quiz <span id="score">0</span></h1>
+        <div id="question-area">
+            <p id="question-text">Loading question...</p>
+            <div id="choices"></div>
+        </div>
+        <div id="game-over" style="display:none;">
+            <h2>Game Over!</h2>
+            <p>Your score: <span id="final-score">0</span></p>
+            <p>Enter your initials:</p>
+            <input type="text" id="initials" maxlength="3" value="AAA">
+            <button id="submit-score">Submit</button>
+            <button id="restart">Play Again</button>
+            <div id="leaderboard">
+                <h3>Top 10</h3>
+                <ol id="scores-list"></ol>
+            </div>
+        </div>
+    </div>
+    <script src="/static/game.js"></script>
+</body>
+</html>
+<!-- tweak -->
