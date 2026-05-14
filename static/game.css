@@ -1,0 +1,110 @@
+body {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Press Start 2P', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    background: #16213e;
+    border: 1px solid #0f3460;
+    padding: 20px;
+    width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #e94560;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#score {
+    float: right;
+    color: #f5c518;
+}
+
+#question-area {
+    margin: 20px 0;
+}
+
+#question-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#choices button {
+    background: #0f3460;
+    color: #e0e0e0;
+    border: 2px solid #533483;
+    padding: 10px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#choices button:hover {
+    background: #533483;
+}
+
+#game-over {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+#game-over h2 {
+    color: #e94560;
+}
+
+#game-over button {
+    background: #0f3460;
+    color: #e0e0e0;
+    border: 2px solid #533483;
+    padding: 10px 20px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#initials {
+    background: #16213e;
+    color: #e0e0e0;
+    border: 2px solid #533483;
+    padding: 5px;
+    font-family: 'Press Start 2P', monospace;
+    width: 80px;
+    text-align: center;
+}
+
+#leaderboard {
+    margin-top: 20px;
+}
+
+#scores-list {
+    list-style: decimal;
+    text-align: left;
+    display: inline-block;
+}
+
+#scores-list li {
+    margin: 5px 0;
+}
